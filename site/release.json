@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "release": 14,
-  "version": "3.0.0-rc.1",
+  "release": 15,
+  "version": "3.0.0-rc.2",
   "mode": "encrypted",
-  "date": "2026-11-27T07:28:19.847Z",
+  "date": "2026-12-10T09:16:20.836Z",
   "keyId": "b4822f30868162d5",
   "salt": "8D4BK4JI/vDZTRm8jc/iaQ==",
-  "keyCheck": "aRxV5zENUaN+rJgri3osHVOqQtRgs3Yi1oC+zZxk5rc4UuRTzFU7VQBBVg==",
+  "keyCheck": "9B9vswbIYlwD1WXRzR1sTAINqNmAO8RHwF5As8+kv0jf3PtmFK0cDe/qJg==",
   "boot": [
     "index.html",
     "login.js",
@@ -17,9 +17,9 @@
     "icon-512-maskable.png"
   ],
   "manifest": {
-    "name": "b/e790c4e1ebe31ae18d23fbfed77339b3aa14406374f02ac773b72e44be188a7f",
-    "length": 38661,
-    "sha256": "e790c4e1ebe31ae18d23fbfed77339b3aa14406374f02ac773b72e44be188a7f"
+    "name": "b/3bfe546e99de95d40ecf8cb3d51fed1f2f7cf595939a8aba86cb267d7cf63342",
+    "length": 39068,
+    "sha256": "3bfe546e99de95d40ecf8cb3d51fed1f2f7cf595939a8aba86cb267d7cf63342"
   },
   "files": null
 }
